@@ -20,6 +20,7 @@
             <artifactId>javafx-controls</artifactId>
             <version>21.0.6</version>
         </dependency>
+
         <dependency>
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-fxml</artifactId>
@@ -61,7 +62,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                edu.utsa.cs3443.fall2026demoproject/edu.utsa.cs3443.fall2026demoproject.HelloApplication
+                                edu.utsa.cs3443.fall2026demoproject/edu.utsa.cs3443.fall2026demoproject.MealMarkerApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
