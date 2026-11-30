@@ -298,4 +298,8 @@ public class HomeController {
         );
     }
 
+    public void setRemainingBudget(double amount) {
+        weeklyBudgetLabel.setText(String.format("$%.2f", amount));
+    }
+
 }
